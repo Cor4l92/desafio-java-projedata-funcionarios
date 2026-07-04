@@ -101,7 +101,7 @@ java main.Principal
 
 🎯 Autor
 Sandro Luis de Paula Junior
-📧 (removido)
+📧 [EMAIL REDACTED]
 📱 WhatsApp
 💻 GitHub
 
